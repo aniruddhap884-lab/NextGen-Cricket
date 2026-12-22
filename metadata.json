@@ -1,0 +1,6 @@
+{
+  "name": "NEXTGEN CRICKET",
+  "description": "Next-generation professional mobile cricket game featuring 6-zone batting physics, 3-phase bowling controls, 5 iconic stadiums, scenarios, nets practice, and the NEXTGEN Cup tournament.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

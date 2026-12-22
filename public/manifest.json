@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "Shadow Cricket",
+  "short_name": "ShadowCric",
+  "description": "First-person camera-tracked Shadow Cricket with live swing & bowling motion tracking.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "theme_color": "#090F1B",
+  "background_color": "#090F1B",
+  "icons": [
+    {
+      "src": "/src/assets/images/emblem_shadow_cricket_1797766890969.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
